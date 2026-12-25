@@ -7,6 +7,11 @@
 - [Início](https://construtorajl.github.io/): serviços, fotos de obras, casas à venda, quem somos, dúvidas frequentes e contato.
 - [Acessibilidade](https://construtorajl.github.io/acessibilidade.html): declaração de acessibilidade do site.
 
+## Casas à venda
+
+- Rua Púrpura, 450, Alto Umuarama (Granville), Uberlândia-MG
+- Rua Singela, 141, Alto Umuarama (Granville), Uberlândia-MG
+
 ## Contato
 
 - WhatsApp: https://wa.me/5534991226190
