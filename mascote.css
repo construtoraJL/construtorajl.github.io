@@ -1,0 +1,12 @@
+/* Mascote Casinha (nome provisório): a casa do logo com carinha, no canto direito. */
+.casinha{position:fixed;right:14px;bottom:12px;z-index:40;display:flex;flex-direction:column;align-items:flex-end;gap:6px;pointer-events:none}
+.casinha svg{filter:drop-shadow(0 6px 10px rgb(0 0 0 / .3));transform-origin:50% 100%}
+.casinha-fala{margin:0;max-width:230px;padding:10px 14px;border-radius:14px 14px 4px 14px;font:600 .9rem/1.35 var(--corpo,system-ui);background:var(--balao,#14202c);color:var(--balao-tinta,#fff);box-shadow:0 8px 20px -10px rgb(0 0 0 / .45);opacity:0;transform:translateY(6px) scale(.96);transform-origin:100% 100%}
+.casinha.falou .casinha-fala{animation:fala 4s cubic-bezier(.23,1,.32,1) forwards}
+.casinha.falou svg{animation:pula .6s cubic-bezier(.23,1,.32,1)}
+@keyframes fala{0%{opacity:0;transform:translateY(6px) scale(.96)}8%,84%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-2px)}}
+@keyframes pula{0%{transform:none}45%{transform:translateY(-10px) scaleY(1.05)}100%{transform:none}}
+@media (max-width:600px){.casinha svg{width:58px;height:60px}.casinha-fala{max-width:180px;font-size:.82rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.casinha.falou .casinha-fala{animation:fala-calma 4s linear forwards;transform:none}.casinha.falou svg{animation:none}}
+
+@keyframes fala-calma{0%{opacity:0}8%,84%{opacity:1}100%{opacity:0}}
